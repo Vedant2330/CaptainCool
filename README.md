@@ -235,3 +235,4 @@ Developed as a demonstration of production-quality multi-agent AI orchestration 
 ---
 
 *Captain Cool OS — because great captains trust data, instinct, and their AI.*
+# CaptainCool
