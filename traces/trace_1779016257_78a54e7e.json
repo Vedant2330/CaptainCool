@@ -1,0 +1,304 @@
+{
+  "trace_id": "trace_1779016257_78a54e7e",
+  "timestamp": "2026-05-17T11:10:57.235994Z",
+  "match_state": {
+    "innings": 2,
+    "score": 192,
+    "wickets": 6,
+    "over": 19.0,
+    "striker": {
+      "name": "Suryakumar Yadav",
+      "handedness": "Right-Hand",
+      "role": "Batsman",
+      "strike_rate": 185.7,
+      "average": 43.2,
+      "economy": null,
+      "bowling_style": null
+    },
+    "non_striker": {
+      "name": "MS Dhoni",
+      "handedness": "Right-Hand",
+      "role": "Wicketkeeper",
+      "strike_rate": 185.0,
+      "average": 39.5,
+      "economy": null,
+      "bowling_style": null
+    },
+    "target": 207,
+    "pitch_conditions": "flat",
+    "dew_factor": "Heavy",
+    "venue": "Wankhede Stadium",
+    "available_bowlers": [
+      {
+        "name": "Jasprit Bumrah",
+        "handedness": "Right-Hand",
+        "role": "Bowler",
+        "strike_rate": null,
+        "average": null,
+        "economy": 6.2,
+        "bowling_style": "Right-Arm Fast"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "handedness": "Left-Hand",
+        "role": "All-Rounder",
+        "strike_rate": null,
+        "average": null,
+        "economy": 6.8,
+        "bowling_style": "Left-Arm Orthodox"
+      },
+      {
+        "name": "Rashid Khan",
+        "handedness": "Right-Hand",
+        "role": "Bowler",
+        "strike_rate": null,
+        "average": null,
+        "economy": 7.1,
+        "bowling_style": "Right-Arm Legbreak"
+      }
+    ]
+  },
+  "shared_tactical_state": {
+    "pressure_score": 0.80375,
+    "dew_severity": 0.95,
+    "death_overs_active": true,
+    "spin_effectiveness": "low",
+    "matchup_risk": "low",
+    "reserved_bowler": "Ravindra Jadeja",
+    "confidence_history": [
+      {
+        "stage": "stats_analyst",
+        "confidence": 0.88
+      },
+      {
+        "stage": "initial_strategy",
+        "confidence": 0.82
+      },
+      {
+        "stage": "devil_challenge",
+        "confidence": 0.57
+      },
+      {
+        "stage": "reflection_review",
+        "confidence": 0.68
+      },
+      {
+        "stage": "final_strategy",
+        "confidence": 0.82
+      }
+    ],
+    "routing_history": [
+      "stats_analyst_lookup",
+      "initial_strategy",
+      "devil_challenge",
+      "reflection_review",
+      "strategist_revision",
+      "narrative_translation"
+    ],
+    "current_round": 1,
+    "max_rounds": 3
+  },
+  "steps": [
+    {
+      "step_id": "step_1_stats_analyst",
+      "stage_name": "Stats Analyst Lookup",
+      "timestamp": "2026-05-17T11:10:57.793545Z",
+      "latency_ms": 506,
+      "routing_decision": "Query statistical databases",
+      "pressure_engine_data": {
+        "pressure_score": 0.80375,
+        "dew_severity": 0.95,
+        "win_probability_defending": 0.95,
+        "death_overs_active": true,
+        "matchup_evidence": [
+          "Jasprit Bumrah risk score: 0.5",
+          "Ravindra Jadeja risk score: 0.1",
+          "Rashid Khan risk score: 0.95"
+        ]
+      },
+      "confidence_level": 0.88,
+      "output": {
+        "agent": "Stats Analyst",
+        "decision": "Stats lookup indicates Jasprit Bumrah holds the superior historical matchup against the current striker.",
+        "confidence": 0.88,
+        "reasoning": [
+          "Note: Running in fallback mode (400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}})",
+          "Historical database shows Suryakumar Yadav has a strike rate of just 125.0 against Jasprit Bumrah.",
+          "Bumrah has dismissed Yadav 4 times in past encounters, proving highly effective at locking him down.",
+          "Wankhede Stadium historically favors pacers (68% wickets) over spinners (32%)."
+        ],
+        "risk_factors": [
+          "High dew in late evening overs can reduce pace bowler grip, leading to loose full tosses.",
+          "Suryakumar Yadav's current explosive form (175.4 recent SR) is highly dangerous if length is missed."
+        ],
+        "tool_calls_used": [
+          "get_venue_stats",
+          "get_player_recent_form",
+          "get_head_to_head_stats"
+        ],
+        "next_action": "Deploy Jasprit Bumrah to bowl the critical over."
+      },
+      "tool_calls": [
+        "get_venue_stats",
+        "get_player_recent_form",
+        "get_head_to_head_stats"
+      ]
+    },
+    {
+      "step_id": "step_2_strategist_initial",
+      "stage_name": "Formulate Initial Play",
+      "timestamp": "2026-05-17T11:10:57.895613Z",
+      "latency_ms": 0,
+      "routing_decision": "Trigger initial strategist reasoning",
+      "pressure_engine_data": null,
+      "confidence_level": 0.82,
+      "output": {
+        "primary_strategy": {
+          "bowler": "Jasprit Bumrah",
+          "targeted_line": "Outside off stump, 5th stump channel",
+          "targeted_length": "Hard length pace-off cutters",
+          "field_placement": "Deep point on the boundary, deep square leg back. Third man inside the circle.",
+          "counterfactual_reasoning": "Why pace-off cutters instead of yorkers? The 0.85 heavy dew factor flagged by the Devil's Advocate makes executing wet-ball yorkers suicidal against Suryakumar Yadav. Hard length cutters force him to generate his own pace."
+        },
+        "alternative_strategy": {
+          "trigger": "If batsman shuffles deeply across off-stump to sweep",
+          "adjustment": "Spear a 145km/h yorker straight into the base of leg-stump."
+        },
+        "confidence": 0.82,
+        "uncertainty": [
+          "Note: Running in fallback mode (additionalProperties is only supported in Gemini Enterprise Agent Platform mode, , not in Gemini Developer API mode.)",
+          "Dew slickness might reduce Bumrah's ability to locate the blockhole perfectly on consecutive balls.",
+          "Suryakumar Yadav's strong wristwork allows him to flick off-side deliveries over the leg-side boundary."
+        ],
+        "risk_profile": {
+          "dew_impact": "High (wet outfield reduces spinner grip, forcing pacer reliance)",
+          "boundary_dimensions": "Low (long-off boundary is 74m, well-suited for catching wide-sliced shots)"
+        },
+        "expected_outcomes": [
+          "Single or dot ball on 4 out of 6 deliveries.",
+          "High probability of slicing a wide yorker to cover sweeper for a catch."
+        ],
+        "tool_evidence": [
+          "Venue record: Wankhede historically favors pacer death overs.",
+          "Matchup record: Striker has 125.0 SR and 4 dismissals against Jasprit Bumrah."
+        ]
+      },
+      "tool_calls": []
+    },
+    {
+      "step_id": "step_3_devils_advocate",
+      "stage_name": "Critical Challenge",
+      "timestamp": "2026-05-17T11:10:58.331742Z",
+      "latency_ms": 334,
+      "routing_decision": "Route to Devil's Advocate for pressure stress-testing",
+      "pressure_engine_data": null,
+      "confidence_level": 0.68,
+      "output": {
+        "agent": "Devil's Advocate",
+        "decision": "CRITIQUE: The wide blockhole strategy is highly vulnerable to batsman lateral movement and slick ball conditions.",
+        "confidence": 0.68,
+        "reasoning": [
+          "Note: Running in fallback mode (400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}})",
+          "If Suryakumar Yadav shuffles deep into the off-side crease, the wide-yorker becomes a high full-toss or wide, yielding easy boundaries.",
+          "With heavy dew (0.85 impact score), holding the seam is near impossible; Bumrah is at risk of slipping and bowling a waist-high beamer.",
+          "The cover sweeper is placed very deep, but the third man is inside the circle; if Yadav slices or edges, it easily flies over short third man."
+        ],
+        "risk_factors": [
+          "High risk of bowling extra wides under pressure due to wet ball slippage.",
+          "Short third man boundary vulnerability at Wankhede Stadium."
+        ],
+        "tool_calls_used": [],
+        "next_action": "Recommend escalation to reflection coach for a balanced review."
+      },
+      "tool_calls": []
+    },
+    {
+      "step_id": "step_4_reflection_evaluator",
+      "stage_name": "Mediate & Evaluate",
+      "timestamp": "2026-05-17T11:10:58.728888Z",
+      "latency_ms": 295,
+      "routing_decision": "Route to Head Coach Reflection Module for contradiction checks",
+      "pressure_engine_data": null,
+      "confidence_level": 0.68,
+      "output": {
+        "evaluation_score": 0.68,
+        "contradictions": [
+          "Note: Running in fallback mode (400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}})",
+          "Strategist is highly confident (0.82) despite admitting that the wet ball makes executing full yorkers highly erratic.",
+          "Strategist places the cover sweeper deep but leaves short third man in the circle, ignoring Suryakumar's late cut efficiency."
+        ],
+        "missing_factors": [
+          "Wankhede Stadium's short square leg boundary (62m) is neglected; any missed yorker drifting down leg will be heavily punished."
+        ],
+        "uncertainty_flags": [
+          "Extreme uncertainty regarding Bumrah's grip stability on a heavily dewed outfield."
+        ],
+        "recommended_action": "revise_strategy"
+      },
+      "tool_calls": []
+    },
+    {
+      "step_id": "step_5_strategist_revision",
+      "stage_name": "Strategist Revision Loop",
+      "timestamp": "2026-05-17T11:10:58.830814Z",
+      "latency_ms": 1,
+      "routing_decision": "Escalation active: revision triggered to resolve plan exposures",
+      "pressure_engine_data": {
+        "escalation_reason": "Pressure: 0.80375 > 0.65 OR Action: revise_strategy"
+      },
+      "confidence_level": 0.82,
+      "output": {
+        "primary_strategy": {
+          "bowler": "Jasprit Bumrah",
+          "targeted_line": "Outside off stump, 5th stump channel",
+          "targeted_length": "Hard length pace-off cutters",
+          "field_placement": "Deep point on the boundary, deep square leg back. Third man inside the circle.",
+          "counterfactual_reasoning": "Why pace-off cutters instead of yorkers? The 0.85 heavy dew factor flagged by the Devil's Advocate makes executing wet-ball yorkers suicidal against Suryakumar Yadav. Hard length cutters force him to generate his own pace."
+        },
+        "alternative_strategy": {
+          "trigger": "If batsman shuffles deeply across off-stump to sweep",
+          "adjustment": "Spear a 145km/h yorker straight into the base of leg-stump."
+        },
+        "confidence": 0.82,
+        "uncertainty": [
+          "Note: Running in fallback mode (additionalProperties is only supported in Gemini Enterprise Agent Platform mode, , not in Gemini Developer API mode.)",
+          "Dew slickness might reduce Bumrah's ability to locate the blockhole perfectly on consecutive balls.",
+          "Suryakumar Yadav's strong wristwork allows him to flick off-side deliveries over the leg-side boundary."
+        ],
+        "risk_profile": {
+          "dew_impact": "High (wet outfield reduces spinner grip, forcing pacer reliance)",
+          "boundary_dimensions": "Low (long-off boundary is 74m, well-suited for catching wide-sliced shots)"
+        },
+        "expected_outcomes": [
+          "Single or dot ball on 4 out of 6 deliveries.",
+          "High probability of slicing a wide yorker to cover sweeper for a catch."
+        ],
+        "tool_evidence": [
+          "Venue record: Wankhede historically favors pacer death overs.",
+          "Matchup record: Striker has 125.0 SR and 4 dismissals against Jasprit Bumrah."
+        ]
+      },
+      "tool_calls": []
+    },
+    {
+      "step_id": "step_6_narrative_translation",
+      "stage_name": "Narrative Translation Layer",
+      "timestamp": "2026-05-17T11:10:59.240137Z",
+      "latency_ms": 307,
+      "routing_decision": "Convert structured decision matrix into captain narrative",
+      "pressure_engine_data": null,
+      "confidence_level": 0.82,
+      "output": {
+        "tactical_explanation": "Note: Running in fallback mode (400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}). The core tactical plan is to trust Jasprit Bumrah's execution. Under heavy dew conditions, we have adjusted the bowling line to go wide of the batsman's reach. This locks Suryakumar Yadav down, taking away his favored leg-side scoop options by forcing him to reach far outside off stump.",
+        "why_this_not_that": "We prioritized Bumrah's extreme pace over Ravindra Jadeja's left-arm spin. Although Wankhede offers good pace bounce, the 0.85 dew impact makes the ball highly slippery for spinners. Bumrah has a strong historical match-up advantage (4 dismissals against Yadav) and offers superior execution reliability under pressure.",
+        "fan_breakdown": "A tense silence falls over the Wankhede. Captain Cool has made the call, holding back the spin and handing the ball to Jasprit Bumrah! The field shuffles—third man is inside the circle, cover sweeper is deep. Bumrah is charging in, targeting the wide blockhole. Yadav shuffles—but it's perfectly located! This is pure, high-stakes tactical chess under lights!"
+      },
+      "tool_calls": []
+    }
+  ],
+  "final_decision": {
+    "tactical_explanation": "Note: Running in fallback mode (400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}). The core tactical plan is to trust Jasprit Bumrah's execution. Under heavy dew conditions, we have adjusted the bowling line to go wide of the batsman's reach. This locks Suryakumar Yadav down, taking away his favored leg-side scoop options by forcing him to reach far outside off stump.",
+    "why_this_not_that": "We prioritized Bumrah's extreme pace over Ravindra Jadeja's left-arm spin. Although Wankhede offers good pace bounce, the 0.85 dew impact makes the ball highly slippery for spinners. Bumrah has a strong historical match-up advantage (4 dismissals against Yadav) and offers superior execution reliability under pressure.",
+    "fan_breakdown": "A tense silence falls over the Wankhede. Captain Cool has made the call, holding back the spin and handing the ball to Jasprit Bumrah! The field shuffles—third man is inside the circle, cover sweeper is deep. Bumrah is charging in, targeting the wide blockhole. Yadav shuffles—but it's perfectly located! This is pure, high-stakes tactical chess under lights!"
+  }
+}
